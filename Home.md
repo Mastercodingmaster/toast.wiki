@@ -4,19 +4,20 @@ Usage of the Toast Package
 
 ***
 ## Basic Usage
-`
+```typescript
 toast({
   position: "bottom-right",
   title: "Welcome to Toast!"
   description: "This is an example of how to use toast"
   variant: "information"
 })
+```
 **Note that the default variant (if you don't put a variant selector) is the success variant**
-`
+
 ## Examples
 
 ### Showing a success message when a user clicks a button
-`
+```typescript
 function showToast() {
   toast({
     title: "Success"
@@ -27,6 +28,6 @@ function showToast() {
       <Button onClick={showToast()}>Submit Form</Button>
     </div>
 }
-`
+```
 
 ### **More Examples soon**
